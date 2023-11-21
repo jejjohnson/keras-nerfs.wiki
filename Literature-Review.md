@@ -20,3 +20,4 @@ Factor Fields
 **Data Assimilation**
 
 * Operator Learning with Neural Fields: Tackling PDEs on General Geometries
+* Latent assimilation with implicit neural representations for unknown dynamics
