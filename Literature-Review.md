@@ -10,6 +10,7 @@ Factor Fields
 
 **Physics Informed**
 
+* GEOGRAPHIC LOCATION ENCODING WITH SPHERICAL HARMONICS AND SINUSOIDAL REPRESENTATION NETWORKS
 * How to train your nerf
 * Shallow water spherical
 
