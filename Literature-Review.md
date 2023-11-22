@@ -1,8 +1,8 @@
 
 
-**Scaling Paper**
+**Positional Encoding**
 
-Factor Fields
+* A Review of Location Encoding for GeoAI: Methods and Applications
 
 
 ***
