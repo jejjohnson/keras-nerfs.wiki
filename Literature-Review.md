@@ -22,3 +22,9 @@ Factor Fields
 
 * Operator Learning with Neural Fields: Tackling PDEs on General Geometries
 * Latent assimilation with implicit neural representations for unknown dynamics
+
+***
+
+**Applications**
+
+* COMPRESSING MULTIDIMENSIONAL WEATHER AND CLIMATE DATA INTO NEURAL NETWORKS
