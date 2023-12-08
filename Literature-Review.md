@@ -16,6 +16,16 @@
 
 
 
+*** 
+
+**Stochasticity**
+
+* Stochastic Neural Radiance Fields: Quantifying Uncertainty in Implicit 3D Representations - [arxiv](https://arxiv.org/abs/2109.02123)
+* Conditional-Flow NeRF: Accurate 3D Modelling with Reliable Uncertainty Quantification - [Project Page](https://poetrywanderer.github.io/CF-NeRF/) | [Paper (arxiv)](https://arxiv.org/abs/2203.10192) | [Code](https://github.com/poetrywanderer/CF-NeRF/tree/main)
+
+
+
+
 ***
 
 **Data Assimilation**
