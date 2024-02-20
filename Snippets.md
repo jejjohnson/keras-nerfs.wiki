@@ -31,3 +31,26 @@ def fourier_features(
     return np.array(features)
 
 ```
+
+
+Cyclic
+
+```Python
+
+def _encode_time(time, shape):
+  """Encode hours since t0 to features."""
+  hours_per_year = int(365.25 * 24)
+  hour_of_year = time % hours_per_year
+  hour_of_day = time % 24
+  encoding = np.stack(
+      [
+          np.sin(2 * np.pi * hour_of_year / hours_per_year),
+          np.cos(2 * np.pi * hour_of_year / hours_per_year),
+          np.sin(2 * np.pi * hour_of_day / 24),
+          np.cos(2 * np.pi * hour_of_day / 24),
+      ],
+      axis=-1,
+  ).astype(np.float32)
+  return np.broadcast_to(encoding[None, None, :], shape + (4,))
+
+```
