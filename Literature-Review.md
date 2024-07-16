@@ -38,3 +38,9 @@
 **Applications**
 
 * COMPRESSING MULTIDIMENSIONAL WEATHER AND CLIMATE DATA INTO NEURAL NETWORKS
+
+
+***
+
+**Vectorized NerF** - [GitHub](https://github.com/jhagnberger/vcnef)
+
