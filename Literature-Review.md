@@ -48,6 +48,7 @@
 ## Papers
 
 * [GeoFAR: Geography-Informed Frequency-Aware Super-Resolution for Climate Data](https://eceo-epfl.github.io/GeoFAR/)
-* * [A Continuous Implicit Neural Representation Framework with Gradient Regularization for Sea Surface Height Reconstruction From Satellite Altimetry](https://egusphere.copernicus.org/preprints/[2026](https://arxiv.org/html/2407.11666v1)/egusphe[re-](https://arxiv.org/html/2407.11666v1)2025-6389/)
+* [A Continuous Implicit Neural Representation Framework with Gradient Regularization for Sea Surface Height Reconstruction From Satellite Altimetry](https://egusphere.copernicus.org/preprints/[2026](https://arxiv.org/html/2407.11666v1)/egusphe[re-](https://arxiv.org/html/2407.11666v1)2025-6389/)
 * [Neural Compression of Atmospheric States](url)
 * [Tensorweave 1.0: interpolating geophysical tensor fields with spatial neural networks](https://gmd.copernicus.org/articles/18/7951/2025/)
+* [Scalable spatiotemporal prediction with Bayesian neural fields](https://www.nature.com/articles/s41467-024-51477-5)
