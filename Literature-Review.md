@@ -44,3 +44,8 @@
 
 **Vectorized NerF** - [GitHub](https://github.com/jhagnberger/vcnef)
 
+
+## Papers
+
+* [GeoFAR: Geography-Informed Frequency-Aware Super-Resolution for Climate Data](https://eceo-epfl.github.io/GeoFAR/)
+
